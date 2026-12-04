@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute harus berupa true atau false.'
   distinct: ':attribute memiliki duplikat.'
   exists: ':attribute yang dipilih tidak valid.'
+  file_too_large: 'Ukuran :attribute terlalu besar.'
+  file_upload_failed: 'File :attribute gagal diunggah.'
   filled: ':attribute harus memiliki nilai.'
   in: ':attribute yang dipilih tidak valid.'
   not_in: ':attribute yang dipilih tidak valid.'
