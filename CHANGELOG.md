@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.8 (2026-12-12)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.7...2.0.8](https://github.com/flarum-lang/indonesian/compare/2.0.7...2.0.8).
+
+
 2.0.7 (2026-12-02)
 ------------------
 
