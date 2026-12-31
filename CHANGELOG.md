@@ -2,6 +2,18 @@ CHANGELOG
 =========
 
 
+2.0.10 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+
+
+All changes: [2.0.9...2.0.10](https://github.com/flarum-lang/indonesian/compare/2.0.9...2.0.10).
+
+
 2.0.9 (2026-12-23)
 ------------------
 
